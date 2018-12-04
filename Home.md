@@ -4,7 +4,7 @@
 Here you can find all the information about the project.
 
 **Open Issues**
-In this [URL (JIRA)](https://jira.weiv.io/projects/M104/issues/?filter=allissues) you can find all the issues of the project. All issues are under the Initiative issue ([M102-2](https://jira.weiv.io/browse/M102-2)).
+In this [URL (JIRA)](https://jira.weiv.io/projects/M104/issues/?filter=allissues) you can find all the issues of the project. All issues are under the Initiative issue ([M102-2](https://jira.weiv.io/browse/M102-2)). This is an ogoing list and can be changed any time with additions and deletions of issues.
 
 **Meeting Notes:**
 In this [URL (Meeting Notes)](https://confluence.weiv.io/display/M1/Meeting+notes) you can find all the meeting notes of the project under the Knowledge page.
