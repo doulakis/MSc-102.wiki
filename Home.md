@@ -20,7 +20,7 @@ Here [KB](https://confluence.weiv.io/pages/viewpage.action?pageId=4784133) are a
     * Feature
     * Task
     * Bug
-      *Sub-Task
+      * Sub-Task
 
 ### The **Workflow** has the statuses:
 
