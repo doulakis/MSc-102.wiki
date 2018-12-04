@@ -4,7 +4,7 @@
 Here you can find all the information about the project.
 
 **Open Issues**
-In this [URL (JIRA)](https://jira.weiv.io/projects/M104/issues/?filter=allissues) you can find all the issues of the project.
+In this [URL (JIRA)](https://jira.weiv.io/projects/M104/issues/?filter=allissues) you can find all the issues of the project. All issues are under the Initiative issue ([M102-2](https://jira.weiv.io/browse/M102-2)).
 
 **Meeting Notes:**
 In this [URL (Meeting Notes)](https://confluence.weiv.io/display/M1/Meeting+notes) you can find all the meeting notes of the project under the Knowledge page.
@@ -12,8 +12,30 @@ In this [URL (Meeting Notes)](https://confluence.weiv.io/display/M1/Meeting+note
 **Knowledge Base - Documentation:**
 Here [KB](https://confluence.weiv.io/pages/viewpage.action?pageId=4784133) are all the information about the project.
 
+### The **Hierarchy** of the project structure is as follow:
+
+* Initiative
+  * Epic
+    * Story
+    * Feature
+    * Task
+    * Bug
+      *Sub-Task
+
+### The **Workflow** has the statuses:
+
+**ToDo:** It is a open issue the development not yet started.
+
+**In Progress:** We are currently working on this issue.
+
+**Done:** The issue is completed
+
+### **Other Info**
+You can find under this issue the estimation of each issue and worklogs.
+
+
 ## Team Members
-* Stelios Doulakis
+* Stelios Doulakis (Project Manager, Backend Developer, Systems Administrator)
 * Thomas Agorastoudis
 * Haris Sarchosis
 * Nikolaos Martikas
