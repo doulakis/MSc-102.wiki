@@ -36,6 +36,6 @@ You can find under this issue the estimation of each issue and worklogs.
 
 ## Team Members
 * Stelios Doulakis (Project Manager, Backend Developer, Systems Administrator)
-* Thomas Agorastoudis
-* Haris Sarchosis
-* Nikolaos Martikas
+* Thomas Agorastoudis (Backend Developer)
+* Haris Sarchosis (Frontend Developer)
+* Nikolaos Martikas (Tester, Product Owner)
