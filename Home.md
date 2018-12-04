@@ -30,6 +30,15 @@ Here [KB](https://confluence.weiv.io/pages/viewpage.action?pageId=4784133) are a
 
 **Done:** The issue is completed
 
+### The **Priority** of the issues is as follow:
+
+* Highest
+* High
+* Medium
+* Low
+* Lowest
+
+
 ### **Other Info**
 You can find under this issue the estimation of each issue and worklogs.
 
